@@ -1,8 +1,8 @@
 # Ember vs Frost
 
 [![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/best-two-player-fighting-game-20261129-1200/abitaceng2221-cmyk/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/best-two-player-fighting-game-20261129-1200/abitaceng2221-cmyk/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/abitaceng2221-cmyk/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/abitaceng2221-cmyk/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
 A two-player fighting game on a sunset dojo rooftop. Ember, the coal-fist brawler, meets Frost, the glacier striker, in a best-of-3 match — 99 seconds a round, first to 2 rounds takes the rooftop.
 
